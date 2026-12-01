@@ -6,7 +6,7 @@
 ##
 set -xe
 FREESWITCH_SOURCE=https://github.com/signalwire/freeswitch.git
-FREESWITCH_RELEASE=1.11.2 #or set this to any other version, for example: v1.10.5
+FREESWITCH_RELEASE=1.11.4 #or set this to any other version, for example: v1.10.5
 PREFIX=/usr/share/freeswitch
 SCRIPT_DIR=$PWD
 
@@ -14,7 +14,8 @@ SCRIPT_DIR=$PWD
 sudo rm -rf $PREFIX
 
 #install dependencies
-sudo apt-get update && sudo apt-get install -y git build-essential python-is-python3 python3-dev autoconf automake libtool libncurses-dev make cmake libjpeg-dev libmpg123-dev pkg-config zlib1g-dev sqlite3 libsqlite3-dev libspeexdsp-dev libspeex-dev libedit-dev libldns-dev liblua5.2-dev libcurl4-gnutls-dev libapr1-dev yasm libsndfile1-dev libopus-dev libtiff-dev libavformat-dev libswscale-dev libswresample-dev libpq-dev zip libmemcached-dev libshout3-dev sox libsox-fmt-mp3 sngrep libmp3lame-dev python3-setuptools libjansson-dev libpcre2-dev
+sudo apt-get update && sudo apt-get install -y git build-essential python-is-python3 python3-dev autoconf automake libtool libncurses-dev make cmake libjpeg-dev libmpg123-dev pkg-config zlib1g-dev sqlite3 libsqlite3-dev libspeexdsp-dev libspeex-dev libedit-dev libldns-dev liblua5.2-dev libcurl4-gnutls-dev libapr1-dev yasm libsndfile1-dev libopus-dev libtiff-dev libavformat-dev libswscale-dev libswresample-dev libpq-dev zip libmemcached-dev
+apt install -y libshout3-dev sox libsox-fmt-mp3 sngrep libmp3lame-dev python3-setuptools libjansson-dev libpcre2-dev libnatpmp-dev libminiupnpc-dev
 
 #cd back one
 cd ..
